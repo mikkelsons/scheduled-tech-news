@@ -19,7 +19,6 @@ The email is sent via Gmail SMTP. Credentials are stored as GitHub Actions secre
 ├── .github/workflows/
 │   ├── scheduled.yml      # Daily scheduled run
 │   └── test.yml           # Manual setup validation
-├── letter_templates/      # Unused letter templates (leftover)
 ├── .gitignore
 ├── main.py                # Main scraper + email script
 └── requirements.txt       # requests, beautifulsoup4
