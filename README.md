@@ -77,5 +77,4 @@ Once enabled, the workflow runs automatically according to the cron schedule in 
 
 - The script only emails on weekdays (Monday–Friday).
 - It currently sends only the single highest-voted story.
-- The `letter_templates/` folder is not used by the current script.
 - Python version in the scheduled workflow is 3.13; the test workflow uses 3.14.
