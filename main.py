@@ -35,7 +35,7 @@ if weekday in range(0, 5):
     email_body = f"""
     {top_article}
     {top_article_link}
-    {top_article_votes}
+    {top_article_votes} votes
     """
 
     with smtplib.SMTP('smtp.gmail.com', 587) as connection:
